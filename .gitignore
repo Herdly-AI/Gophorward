@@ -1,0 +1,15 @@
+Gophorward
+*.exe
+
+coverage.out
+*.test
+
+.env
+
+.vscode/
+.idea/
+.DS_Store
+
+*.log
+# Project-level Claude artifacts (skills are tracked, settings/local state isn't)
+.claude/settings.local.json
